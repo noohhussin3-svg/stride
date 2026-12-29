@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://noohhussin3-svg.github.io/stride/sitemap.xml

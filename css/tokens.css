@@ -1,0 +1,77 @@
+/* STRIDE Storefront — Design Tokens */
+:root {
+  /* Palette */
+  --bg-page: #f7f7f5;
+  --bg-surface: #ffffff;
+  --bg-muted: #efefeb;
+  --bg-subtle: #f2f2ee;
+  --bg-dark: #111111;
+  --bg-dark-elevated: #1b1b1d;
+
+  --text-primary: #111111;
+  --text-secondary: #4a4a4f;
+  --text-muted: #6c6c73;
+  --text-on-dark: #f7f7f5;
+  --text-on-dark-muted: #b3b3ba;
+
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --accent-border: #bfdbfe;
+
+  --success: #15803d;
+  --success-soft: #f0fdf4;
+  --success-border: #bbf7d0;
+
+  --danger: #b91c1c;
+  --danger-soft: #fef2f2;
+  --danger-border: #fecaca;
+
+  --warning: #a16207;
+  --warning-soft: #fefce8;
+
+  --border-subtle: rgba(17, 17, 17, 0.08);
+  --border-default: rgba(17, 17, 17, 0.13);
+  --border-strong: rgba(17, 17, 17, 0.24);
+
+  /* Typography */
+  --font-ar: "Cairo", "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-en: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-sans: var(--font-ar);
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-full: 9999px;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(17, 17, 17, 0.04);
+  --shadow-sm: 0 4px 14px rgba(17, 17, 17, 0.05);
+  --shadow-md: 0 12px 30px rgba(17, 17, 17, 0.08);
+  --shadow-lg: 0 22px 54px rgba(17, 17, 17, 0.16);
+
+  /* Layout */
+  --container-max: 1280px;
+  --container-pad: clamp(16px, 3vw, 28px);
+  --header-height: 70px;
+  --z-header: 40;
+  --z-floating: 50;
+  --z-backdrop: 80;
+  --z-drawer: 90;
+  --z-modal: 100;
+  --z-toast: 120;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 150ms var(--ease-out);
+  --t-base: 240ms var(--ease-out);
+  --t-slow: 360ms var(--ease-out);
+}
+
+html[lang="en"] {
+  --font-sans: var(--font-en);
+}

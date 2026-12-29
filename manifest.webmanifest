@@ -1,0 +1,23 @@
+{
+  "name": "STRIDE | سترايد للملابس والأحذية الرياضية",
+  "short_name": "STRIDE",
+  "description": "متجر سترايد في مصر للملابس الرياضية، الترنجات، الكوتشيات، الشباشب، وأحذية كرة القدم مع دليل المقاسات والشحن لجميع المحافظات.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F7F5",
+  "theme_color": "#111111",
+  "lang": "ar-EG",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "assets/images/stride-icon.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "assets/images/stride-icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
